@@ -1,0 +1,26 @@
+# Raw datasets & large archives (keep local only)
+data/raw/
+*.zip
+*.tar.gz
+*.rar
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.onnx
+runs/
+
+# Secrets & local environment
+.env
+*.pem
+*.key
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# OS metadata
+.DS_Store
+Thumbs.db
