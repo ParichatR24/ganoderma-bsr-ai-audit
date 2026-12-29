@@ -1,0 +1,5 @@
+annotation_file,inferred_split,num_images,unannotated_images,num_annotations,invalid_bboxes,class_breakdown
+Ganoderma_UAV_RGB_Dataset_v2_PUBLIC_RELEASE_FINAL\Ganoderma_UAV_RGB_Dataset_v2\annotations\instances_all.json,combined_or_other,1352,0,9400,0,"{""ganoderma_affected_palm"": 722, ""survey_negative_normal_palm"": 8678}"
+Ganoderma_UAV_RGB_Dataset_v2_PUBLIC_RELEASE_FINAL\Ganoderma_UAV_RGB_Dataset_v2\annotations\instances_test.json,test,118,0,640,0,"{""ganoderma_affected_palm"": 61, ""survey_negative_normal_palm"": 579}"
+Ganoderma_UAV_RGB_Dataset_v2_PUBLIC_RELEASE_FINAL\Ganoderma_UAV_RGB_Dataset_v2\annotations\instances_train.json,train,1128,0,8001,0,"{""ganoderma_affected_palm"": 599, ""survey_negative_normal_palm"": 7402}"
+Ganoderma_UAV_RGB_Dataset_v2_PUBLIC_RELEASE_FINAL\Ganoderma_UAV_RGB_Dataset_v2\annotations\instances_validation.json,val,106,0,759,0,"{""ganoderma_affected_palm"": 62, ""survey_negative_normal_palm"": 697}"
